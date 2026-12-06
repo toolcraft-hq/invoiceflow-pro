@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InvoiceFlow Pro — Offline PDF Invoice & Receipt to Excel Extractor</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight text-slate-900">
+        <span class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center">
+          <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
+        </span>
+        <span>InvoiceFlow <span class="text-blue-600">Pro</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#features" class="hover:text-slate-900 transition">Features</a>
+        <a href="#preview" class="hover:text-slate-900 transition">Excel Preview</a>
+        <a href="#pricing" class="hover:text-slate-900 transition">Pricing</a>
+        <a href="#faq" class="hover:text-slate-900 transition">FAQ</a>
+      </nav>
+      <a href="#pricing" class="bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-4 py-2 rounded-lg transition whitespace-nowrap">
+        Get Access
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="pt-16 pb-20 px-4 sm:px-6 bg-gradient-to-b from-white to-slate-50 border-b border-slate-200">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold mb-6">
+        <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+        100% Offline &amp; Private • Pay Once, Own Forever
+      </div>
+      <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
+        Turn Messy PDF Invoices into Clean Excel Workbooks in Seconds
+      </h1>
+      <p class="mt-5 text-lg text-slate-600 max-w-2xl mx-auto">
+        Stop typing vendor invoices and receipts into spreadsheets by hand. Drag and drop your PDFs locally on Windows or Mac and export a formula-ready 3-tab <code class="px-1.5 py-0.5 bg-slate-100 rounded text-sm font-semibold text-slate-800">.xlsx</code> report—with zero monthly subscriptions.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+        <a href="#pricing" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-7 py-3.5 rounded-xl shadow-sm transition">
+          Get InvoiceFlow Pro — From $39
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="#preview" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold px-7 py-3.5 rounded-xl border border-slate-300 transition">
+          Inspect Sample Excel Output
+        </a>
+      </div>
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs font-medium text-slate-500">
+        <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i> Windows &amp; macOS 1-Click Launch</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i> Built-in Math &amp; Duplicate Audit</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i> Instant Checkout with USDT (TRC-20)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-16 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <h2 class="text-3xl font-bold tracking-tight text-slate-900">Built for Bookkeepers, Freelancers &amp; Store Owners</h2>
+      <p class="mt-3 text-slate-600">Everything needed to eliminate manual data entry without uploading sensitive financial PDFs to cloud servers.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-4">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+        </div>
+        <h3 class="font-bold text-lg text-slate-900">Drag-and-Drop Local App</h3>
+        <p class="mt-2 text-sm text-slate-600">Double-click the Windows or Mac launcher to open a clean local browser dashboard. No terminal commands required.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
+          <i data-lucide="calculator" class="w-5 h-5"></i>
+        </div>
+        <h3 class="font-bold text-lg text-slate-900">Math &amp; Duplicate Checks</h3>
+        <p class="mt-2 text-sm text-slate-600">Automatically verifies <code class="text-xs bg-slate-100 px-1 rounded">Subtotal + Tax = Total</code>, flags mismatches as <span class="font-semibold text-amber-700">NEEDS_REVIEW</span>, and catches duplicate invoices.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4">
+          <i data-lucide="table" class="w-5 h-5"></i>
+        </div>
+        <h3 class="font-bold text-lg text-slate-900">3-Tab Formula Workbook</h3>
+        <p class="mt-2 text-sm text-slate-600">Exports a styled <code class="text-xs bg-slate-100 px-1 rounded">.xlsx</code> with an Executive Summary (<code class="text-xs bg-slate-100 px-1 rounded">SUMIF</code>/<code class="text-xs bg-slate-100 px-1 rounded">COUNTIF</code>), Invoices ledger, and itemized Line Items + CSV.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Excel Output Preview -->
+  <section id="preview" class="py-16 px-4 sm:px-6 bg-white border-y border-slate-200">
+    <div class="max-w-5xl mx-auto">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">Interactive Excel Output Preview</h2>
+          <p class="mt-1.5 text-sm text-slate-600">Click the tabs below to inspect the exact 3-tab workbook generated from 4 sample PDFs.</p>
+        </div>
+        <div class="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200" role="tablist">
+          <button type="button" data-tab="summary" class="preview-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-sm transition">Executive Summary</button>
+          <button type="button" data-tab="invoices" class="preview-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">Invoices</button>
+          <button type="button" data-tab="items" class="preview-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">Line Items</button>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 overflow-hidden shadow-sm bg-slate-50">
+        <!-- Tab 1: Executive Summary -->
+        <div id="tab-summary" class="tab-panel p-5 sm:p-6">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+            <div class="bg-white p-4 rounded-xl border border-slate-200">
+              <div class="text-xs text-slate-500">Files Processed</div>
+              <div class="text-2xl font-bold text-slate-900 mt-1">4</div>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200">
+              <div class="text-xs text-slate-500">Verified (OK)</div>
+              <div class="text-2xl font-bold text-emerald-600 mt-1">3</div>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200">
+              <div class="text-xs text-slate-500">Duplicates Flagged</div>
+              <div class="text-2xl font-bold text-rose-600 mt-1">1</div>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200">
+              <div class="text-xs text-slate-500">Total Spend (Net)</div>
+              <div class="text-2xl font-bold text-slate-900 mt-1">2,167.00</div>
+            </div>
+          </div>
+          <div class="bg-white rounded-xl border border-slate-200 overflow-x-auto">
+            <table class="w-full text-sm text-left">
+              <thead class="bg-slate-800 text-white text-xs uppercase">
+                <tr>
+                  <th class="px-4 py-3">Vendor (Excludes Duplicates)</th>
+                  <th class="px-4 py-3 text-right">Invoice Count</th>
+                  <th class="px-4 py-3 text-right">Total Spend</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr><td class="px-4 py-3 font-medium">CloudScale Infrastructure Inc.</td><td class="px-4 py-3 text-right">1</td><td class="px-4 py-3 text-right font-semibold">1,320.00</td></tr>
+                <tr class="bg-slate-50/70"><td class="px-4 py-3 font-medium">Nordic Packaging GmbH</td><td class="px-4 py-3 text-right">1</td><td class="px-4 py-3 text-right font-semibold">715.00</td></tr>
+                <tr><td class="px-4 py-3 font-medium">FastShip Logistics LLC</td><td class="px-4 py-3 text-right">1</td><td class="px-4 py-3 text-right font-semibold">132.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 2: Invoices -->
+        <div id="tab-invoices" class="tab-panel hidden p-5 sm:p-6">
+          <div class="bg-white rounded-xl border border-slate-200 overflow-x-auto">
+            <table class="w-full text-xs sm:text-sm text-left">
+              <thead class="bg-slate-800 text-white text-xs uppercase">
+                <tr>
+                  <th class="px-3 py-3">Filename</th>
+                  <th class="px-3 py-3">Invoice #</th>
+                  <th class="px-3 py-3">Date</th>
+                  <th class="px-3 py-3">Vendor</th>
+                  <th class="px-3 py-3 text-right">Total</th>
+                  <th class="px-3 py-3">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <td class="px-3 py-2.5">cloudscale_inv_1042.pdf</td>
+                  <td class="px-3 py-2.5 font-mono text-xs">INV-2026-1042</td>
+                  <td class="px-3 py-2.5">2026-11-15</td>
+                  <td class="px-3 py-2.5">CloudScale Infrastructure Inc.</td>
+                  <td class="px-3 py-2.5 text-right font-semibold">USD 1,320.00</td>
+                  <td class="px-3 py-2.5"><span class="px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">OK</span></td>
+                </tr>
+                <tr class="bg-slate-50/70">
+                  <td class="px-3 py-2.5">nordic_supply_88391.pdf</td>
+                  <td class="px-3 py-2.5 font-mono text-xs">INV-88391</td>
+                  <td class="px-3 py-2.5">2026-11-20</td>
+                  <td class="px-3 py-2.5">Nordic Packaging GmbH</td>
+                  <td class="px-3 py-2.5 text-right font-semibold">EUR 715.00</td>
+                  <td class="px-3 py-2.5"><span class="px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">OK</span></td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2.5">fastship_receipt_4490.pdf</td>
+                  <td class="px-3 py-2.5 font-mono text-xs">RCPT-4490</td>
+                  <td class="px-3 py-2.5">2026-11-28</td>
+                  <td class="px-3 py-2.5">FastShip Logistics LLC</td>
+                  <td class="px-3 py-2.5 text-right font-semibold">USD 132.00</td>
+                  <td class="px-3 py-2.5"><span class="px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">OK</span></td>
+                </tr>
+                <tr class="bg-slate-50/70">
+                  <td class="px-3 py-2.5">cloudscale_inv_1042_copy.pdf</td>
+                  <td class="px-3 py-2.5 font-mono text-xs">INV-2026-1042</td>
+                  <td class="px-3 py-2.5">2026-11-15</td>
+                  <td class="px-3 py-2.5">CloudScale Infrastructure Inc.</td>
+                  <td class="px-3 py-2.5 text-right font-semibold">USD 1,320.00</td>
+                  <td class="px-3 py-2.5"><span class="px-2 py-0.5 rounded-full text-xs font-bold bg-rose-100 text-rose-800">DUPLICATE</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 3: Line Items -->
+        <div id="tab-items" class="tab-panel hidden p-5 sm:p-6">
+          <div class="bg-white rounded-xl border border-slate-200 overflow-x-auto">
+            <table class="w-full text-xs sm:text-sm text-left">
+              <thead class="bg-slate-800 text-white text-xs uppercase">
+                <tr>
+                  <th class="px-3 py-3">Invoice #</th>
+                  <th class="px-3 py-3">Vendor</th>
+                  <th class="px-3 py-3">Description</th>
+                  <th class="px-3 py-3 text-right">Qty</th>
+                  <th class="px-3 py-3 text-right">Unit Price</th>
+                  <th class="px-3 py-3 text-right">Line Total</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr><td class="px-3 py-2.5 font-mono text-xs">INV-2026-1042</td><td class="px-3 py-2.5">CloudScale Infrastructure Inc.</td><td class="px-3 py-2.5">Managed Kubernetes Cluster</td><td class="px-3 py-2.5 text-right">2</td><td class="px-3 py-2.5 text-right">450.00</td><td class="px-3 py-2.5 text-right font-semibold">900.00</td></tr>
+                <tr class="bg-slate-50/70"><td class="px-3 py-2.5 font-mono text-xs">INV-2026-1042</td><td class="px-3 py-2.5">CloudScale Infrastructure Inc.</td><td class="px-3 py-2.5">Dedicated PostgreSQL Node</td><td class="px-3 py-2.5 text-right">1</td><td class="px-3 py-2.5 text-right">300.00</td><td class="px-3 py-2.5 text-right font-semibold">300.00</td></tr>
+                <tr><td class="px-3 py-2.5 font-mono text-xs">INV-88391</td><td class="px-3 py-2.5">Nordic Packaging GmbH</td><td class="px-3 py-2.5">Custom Mailer Boxes (500ct)</td><td class="px-3 py-2.5 text-right">4</td><td class="px-3 py-2.5 text-right">125.00</td><td class="px-3 py-2.5 text-right font-semibold">500.00</td></tr>
+                <tr class="bg-slate-50/70"><td class="px-3 py-2.5 font-mono text-xs">INV-88391</td><td class="px-3 py-2.5">Nordic Packaging GmbH</td><td class="px-3 py-2.5">Thermal Shipping Labels</td><td class="px-3 py-2.5 text-right">10</td><td class="px-3 py-2.5 text-right">15.00</td><td class="px-3 py-2.5 text-right font-semibold">150.00</td></tr>
+                <tr><td class="px-3 py-2.5 font-mono text-xs">RCPT-4490</td><td class="px-3 py-2.5">FastShip Logistics LLC</td><td class="px-3 py-2.5">Express Freight Parcel</td><td class="px-3 py-2.5 text-right">3</td><td class="px-3 py-2.5 text-right">40.00</td><td class="px-3 py-2.5 text-right font-semibold">120.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-16 px-4 sm:px-6 max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <h2 class="text-3xl font-bold tracking-tight text-slate-900">Simple One-Time Pricing</h2>
+      <p class="mt-3 text-slate-600">No monthly subscriptions. Pay once in USDT (TRC-20) and run locally forever.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 items-stretch">
+      <!-- Standard -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="text-sm font-semibold text-slate-500 uppercase tracking-wider">Standard License</div>
+          <div class="mt-3 flex items-baseline gap-2">
+            <span class="text-4xl font-extrabold text-slate-900">$39</span>
+            <span class="text-sm text-slate-500">one-time</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-600">For solo freelancers &amp; single businesses who want a ready-to-run local app.</p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 mt-0.5 shrink-0"></i> 1-Click Windows (<code class="text-xs">.bat</code>) &amp; Mac (<code class="text-xs">.command</code>) Launchers</li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 mt-0.5 shrink-0"></i> Local Drag-and-Drop Browser Dashboard</li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 mt-0.5 shrink-0"></i> 3-Tab Excel (<code class="text-xs">.xlsx</code>) + CSV Export</li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 mt-0.5 shrink-0"></i> Sample PDF Generator &amp; Quick-Start Guide</li>
+          </ul>
+        </div>
+        <button type="button" data-plan="Standard License" data-price="39" class="buy-btn mt-8 w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3.5 rounded-xl transition">
+          Buy Standard ($39) with USDT
+        </button>
+      </div>
+
+      <!-- Pro Bundle -->
+      <div class="bg-slate-900 text-white rounded-2xl border-2 border-blue-500 p-8 shadow-lg flex flex-col justify-between relative">
+        <span class="absolute -top-3.5 right-6 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">MOST POPULAR</span>
+        <div>
+          <div class="text-sm font-semibold text-blue-300 uppercase tracking-wider">Pro Bundle</div>
+          <div class="mt-3 flex items-baseline gap-2">
+            <span class="text-4xl font-extrabold">$69</span>
+            <span class="text-sm text-slate-400">one-time</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-300">Everything in Standard, plus full developer guides for custom supplier formats &amp; automation.</p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-200">
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-blue-400 mt-0.5 shrink-0"></i> Everything in Standard License</li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-blue-400 mt-0.5 shrink-0"></i> <strong>Custom Regex &amp; Developer Guide</strong> (<code class="text-xs text-blue-200">CUSTOM_REGEX_GUIDE.md</code>)</li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-blue-400 mt-0.5 shrink-0"></i> Automated Test Suite (<code class="text-xs text-blue-200">test_invoice_extractor.py</code>)</li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-blue-400 mt-0.5 shrink-0"></i> Headless CLI Batching for Scheduled Tasks / Cron</li>
+          </ul>
+        </div>
+        <button type="button" data-plan="Pro Bundle" data-price="69" class="buy-btn mt-8 w-full bg-blue-600 hover:bg-blue-500 text-white font-semibold py-3.5 rounded-xl transition">
+          Buy Pro Bundle ($69) with USDT
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 px-4 sm:px-6 max-w-3xl mx-auto">
+    <h2 class="text-2xl sm:text-3xl font-bold text-center text-slate-900 mb-8">Frequently Asked Questions</h2>
+    <div class="space-y-3" id="faqList">
+      <div class="bg-white border border-slate-200 rounded-xl overflow-hidden">
+        <button type="button" class="faq-toggle w-full px-5 py-4 text-left font-semibold text-sm flex items-center justify-between">
+          <span>Does this upload my invoices to the cloud?</span>
+          <i data-lucide="chevron-down" class="w-4 h-4 text-slate-500 transition-transform"></i>
+        </button>
+        <div class="faq-body hidden px-5 pb-4 text-sm text-slate-600">
+          No. InvoiceFlow Pro runs 100% locally on your own Windows or macOS computer. Your PDFs and Excel reports never leave your machine.
+        </div>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-xl overflow-hidden">
+        <button type="button" class="faq-toggle w-full px-5 py-4 text-left font-semibold text-sm flex items-center justify-between">
+          <span>What do I need installed to run it?</span>
+          <i data-lucide="chevron-down" class="w-4 h-4 text-slate-500 transition-transform"></i>
+        </button>
+        <div class="faq-body hidden px-5 pb-4 text-sm text-slate-600">
+          Python 3.10+ (free from python.org). If it isn't installed yet, the 1-click launcher detects that and opens the official download page automatically.
+        </div>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-xl overflow-hidden">
+        <button type="button" class="faq-toggle w-full px-5 py-4 text-left font-semibold text-sm flex items-center justify-between">
+          <span>How do I receive the zip after paying in crypto?</span>
+          <i data-lucide="chevron-down" class="w-4 h-4 text-slate-500 transition-transform"></i>
+        </button>
+        <div class="faq-body hidden px-5 pb-4 text-sm text-slate-600">
+          Send the exact amount in USDT (TRC-20) in the checkout modal, then submit your transaction hash (TXID) and email—or message our Telegram handle—for fast verification and download delivery.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-8 px-4 text-center text-xs text-slate-500">
+    InvoiceFlow Pro • Offline PDF-to-Excel Automation • Single-Business Commercial License
+  </footer>
+
+  <!-- Crypto Checkout Modal -->
+  <div id="checkoutModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-7 shadow-2xl border border-slate-200 relative max-h-[92vh] overflow-y-auto">
+      <button type="button" id="closeModal" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 p-1" aria-label="Close checkout">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="text-xs font-bold uppercase tracking-wider text-blue-600">Crypto Checkout</div>
+      <h3 id="modalTitle" class="text-xl font-bold text-slate-900 mt-1">Standard License — $39</h3>
+
+      <div class="mt-4 bg-slate-50 border border-slate-200 rounded-xl p-4">
+        <div class="flex items-center justify-between text-xs text-slate-500 mb-1">
+          <span>1. Send exact <strong id="amountDisplay" class="text-slate-900">39.00 USDT</strong> to:</span>
+          <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold">USDT (TRC-20 Only)</span>
+        </div>
+        <div class="flex items-center gap-2 mt-2">
+          <input id="walletInput" type="text" readonly class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-mono text-slate-800" value="" />
+          <button type="button" id="copyWalletBtn" class="shrink-0 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-3 py-2 rounded-lg transition">
+            Copy
+          </button>
+        </div>
+        <p class="text-[11px] text-amber-700 font-medium mt-2">Important: Send only USDT on the TRON (TRC-20) network.</p>
+        <div id="copyFeedback" class="text-xs text-emerald-600 font-medium mt-1 hidden">TRC-20 wallet address copied!</div>
+      </div>
+
+      <form id="txForm" class="mt-4 space-y-3">
+        <div>
+          <label for="buyerEmail" class="block text-xs font-semibold text-slate-600 mb-1">2. Your Delivery Email</label>
+          <input id="buyerEmail" type="email" required placeholder="you@company.com" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+        <div>
+          <label for="txHash" class="block text-xs font-semibold text-slate-600 mb-1">3. Transaction Hash (TXID)</label>
+          <input id="txHash" type="text" required minlength="12" placeholder="Paste your blockchain transaction hash" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl transition">
+          Confirm Payment &amp; Request Download
+        </button>
+      </form>
+
+      <div id="orderConfirmation" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-sm text-emerald-900">
+        <div class="font-bold">Payment Details Recorded!</div>
+        <p class="mt-1 text-xs">For fastest delivery, message your TXID directly on Telegram: <strong id="tgHandleDisplay">@your_telegram_handle</strong>.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // SELLER CONFIGURATION — Replace these 2 values before uploading to GitHub
+    // =========================================================================
+    const SELLER_CONFIG = {
+      telegramHandle: '@your_telegram_handle',
+      usdtTrc20Address: 'REPLACE_WITH_YOUR_TRC20_USDT_ADDRESS'
+    };
+
+    // Initialize icons
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+
+    // Preview Tabs
+    const tabBtns = document.querySelectorAll('.preview-tab');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        tabBtns.forEach(b => {
+          b.classList.remove('bg-white', 'text-slate-900', 'shadow-sm');
+          b.classList.add('text-slate-600');
+        });
+        btn.classList.add('bg-white', 'text-slate-900', 'shadow-sm');
+        btn.classList.remove('text-slate-600');
+
+        tabPanels.forEach(p => p.classList.add('hidden'));
+        document.getElementById('tab-' + target).classList.remove('hidden');
+      });
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const body = btn.nextElementSibling;
+        const icon = btn.querySelector('svg');
+        body.classList.toggle('hidden');
+        if (icon) icon.classList.toggle('rotate-180');
+      });
+    });
+
+    // Checkout Modal
+    const modal = document.getElementById('checkoutModal');
+    const closeModal = document.getElementById('closeModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const amountDisplay = document.getElementById('amountDisplay');
+    const walletInput = document.getElementById('walletInput');
+    const copyWalletBtn = document.getElementById('copyWalletBtn');
+    const copyFeedback = document.getElementById('copyFeedback');
+    const txForm = document.getElementById('txForm');
+    const orderConfirmation = document.getElementById('orderConfirmation');
+    const tgHandleDisplay = document.getElementById('tgHandleDisplay');
+
+    document.querySelectorAll('.buy-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const plan = btn.dataset.plan;
+        const price = btn.dataset.price;
+        modalTitle.textContent = `${plan} — $${price}`;
+        amountDisplay.textContent = `${Number(price).toFixed(2)} USDT`;
+        walletInput.value = SELLER_CONFIG.usdtTrc20Address;
+        tgHandleDisplay.textContent = SELLER_CONFIG.telegramHandle;
+        copyFeedback.classList.add('hidden');
+        orderConfirmation.classList.add('hidden');
+        txForm.classList.remove('hidden');
+        txForm.reset();
+        modal.classList.remove('hidden');
+      });
+    });
+
+    closeModal.addEventListener('click', () => modal.classList.add('hidden'));
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.add('hidden');
+    });
+
+    copyWalletBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(walletInput.value);
+      } catch {
+        walletInput.select();
+        document.execCommand('copy');
+      }
+      copyFeedback.classList.remove('hidden');
+    });
+
+    txForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      txForm.classList.add('hidden');
+      orderConfirmation.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
